@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="Images/Glo.png" type="image/x-icon">
+    <title>Glo World - Homepage</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Styles/main.css">
+    <link rel="stylesheet" href="Styles/home.css">
+    <link rel="stylesheet" href="Styles/initial_swipwe.css">
+    <link rel="stylesheet" href="Styles/swiper.css">
+</head>
+<body>
+<!-- mobile -->
+    <header>
+    <div class="parent">
+        <div class="glo1">
+
+            <img width="100%" src="Images/logo.png" alt="">
+        </div>
+
+        <div class="icons1">
+            <input maxlength="2" type="text" list="country" id="countrylst" />
+          <datalist id="country">
+            <option value="Ng" label="Nigeria">Nigeria</option>
+            <option value="Gh" label="Ghana">Ghana</option>
+          </datalist>
+        </div>
+
+        <div class="icons2">
+            <svg width="" height="" viewBox="0 0 24 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M23.3897 0H19.6419C18.9266 0 18.2138 0.539299 18.0193 1.22779L17.0069 4.81088C16.8911 4.77865 16.7693 4.76001 16.6425 4.76001H8.11967C7.70816 2.9252 6.06723 1.54977 4.1101 1.54977C1.84376 1.54977 0 3.39361 0 5.65979C0 7.73356 1.54432 9.4527 3.54312 9.72984C3.54223 9.75662 3.54239 9.78364 3.54508 9.81107L3.75751 11.9644C3.8328 12.7273 4.49223 13.3249 5.25885 13.3249H14.6565C15.3749 13.3249 16.0845 12.7816 16.2721 12.0882L17.4473 7.7421L19.194 1.55978C19.2415 1.39204 19.4674 1.22095 19.6418 1.22095H23.3896C23.7267 1.22095 24 0.94772 24 0.610516C24 0.273312 23.7268 0 23.3897 0ZM1.22087 5.65979C1.22087 4.06672 2.51694 2.77064 4.1101 2.77064C5.70325 2.77064 6.99924 4.06672 6.99924 5.65979C6.99924 7.25286 5.70317 8.54893 4.1101 8.54893C2.51702 8.54893 1.22087 7.25294 1.22087 5.65979ZM15.0936 11.7694C15.0488 11.9351 14.8281 12.104 14.6565 12.104H5.25885C5.12488 12.104 4.9857 11.9779 4.97252 11.8445L4.76269 9.71739C6.6163 9.42031 8.05879 7.87957 8.20636 5.98088H16.6424C16.6483 5.98088 16.6535 5.98112 16.6581 5.98145C16.6572 5.986 16.6561 5.99113 16.6545 5.99675L15.0936 11.7694Z" fill="#4BB44E"/>
+            <path d="M7.04064 14.0201C5.9937 14.0201 5.14194 14.8719 5.14194 15.9188C5.14194 16.9658 5.9937 17.8175 7.04064 17.8175C8.08758 17.8175 8.93942 16.9658 8.93942 15.9188C8.93942 14.8719 8.08758 14.0201 7.04064 14.0201ZM7.04064 16.5967C6.66689 16.5967 6.36281 16.2926 6.36281 15.9188C6.36281 15.5451 6.66689 15.241 7.04064 15.241C7.41439 15.241 7.71855 15.5451 7.71855 15.9188C7.71855 16.2926 7.41439 16.5967 7.04064 16.5967Z" fill="#4BB44E"/>
+            <path d="M13.061 14.0201C12.0141 14.0201 11.1624 14.8719 11.1624 15.9188C11.1624 16.9658 12.0141 17.8175 13.061 17.8175C14.108 17.8175 14.9597 16.9658 14.9597 15.9188C14.9597 14.8719 14.108 14.0201 13.061 14.0201ZM13.061 16.5967C12.6873 16.5967 12.3832 16.2926 12.3832 15.9188C12.3832 15.5451 12.6873 15.241 13.061 15.241C13.4348 15.241 13.7389 15.5451 13.7389 15.9188C13.7389 16.2926 13.4348 16.5967 13.061 16.5967Z" fill="#4BB44E"/>
+            <path d="M4.72041 7.17171V6.2703H5.62207C5.95919 6.2703 6.2325 5.99707 6.2325 5.65986C6.2325 5.32266 5.95919 5.04943 5.62207 5.04943H4.72041V4.1477C4.72041 3.81049 4.4471 3.53726 4.10998 3.53726C3.77286 3.53726 3.49954 3.81049 3.49954 4.1477V5.04935H2.59814C2.26101 5.04935 1.9877 5.32258 1.9877 5.65978C1.9877 5.99699 2.26101 6.27022 2.59814 6.27022H3.49954V7.17162C3.49954 7.50883 3.77286 7.78206 4.10998 7.78206C4.4471 7.78206 4.72041 7.50883 4.72041 7.17171Z" fill="#B8D432"/>
+            </svg>
+
+            <svg viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+            <title>Search</title>
+            <desc>Created with Sketch.</desc>
+            <defs></defs>
+            <g id="icon-search" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+                <circle id="Oval-2" stroke="#006837" stroke-width="3" cx="10.5" cy="10.5" r="7"></circle>
+                <path d="M15.5,15.5 L21.5,21.5" id="Line" stroke="#006837" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+            </g>
+            </svg>
+        </div>
+        
+        <div class="homebtn" onclick="openSidebar()">
+            <svg viewBox="0 0 24 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M24.0001 2.59991V0.927184C24.0001 0.700668 23.9027 0.504647 23.7078 0.339116C23.513 0.173585 23.2822 0.0908203 23.0156 0.0908203H1.35727C1.09064 0.0908203 0.859911 0.173585 0.665067 0.339116C0.470223 0.504647 0.372803 0.700668 0.372803 0.927184V2.59991C0.372803 2.82643 0.470223 3.02245 0.665067 3.18798C0.859911 3.35351 1.09064 3.43628 1.35727 3.43628H23.0156C23.2822 3.43628 23.513 3.35351 23.7078 3.18798C23.9027 3.02245 24.0001 2.82643 24.0001 2.59991ZM24.0001 7.61799V9.29072C24.0001 9.51723 23.9027 9.71325 23.7078 9.87879C23.513 10.0443 23.2822 10.1271 23.0156 10.1271H1.35727C1.09064 10.1271 0.859911 10.0443 0.665067 9.87879C0.470223 9.71325 0.372803 9.51723 0.372803 9.29072V7.61799C0.372803 7.39147 0.470223 7.19545 0.665067 7.02992C0.859911 6.86439 1.09064 6.78163 1.35727 6.78163H23.0156C23.2822 6.78163 23.513 6.86439 23.7078 7.02992C23.9027 7.19545 24.0001 7.39147 24.0001 7.61799ZM24.0001 14.3091V15.9818C24.0001 16.2083 23.9027 16.4043 23.7078 16.5698C23.513 16.7354 23.2822 16.8181 23.0156 16.8181H1.35727C1.09064 16.8181 0.859911 16.7354 0.665067 16.5698C0.470223 16.4043 0.372803 16.2083 0.372803 15.9818V14.3091C0.372803 14.0825 0.470223 13.8865 0.665067 13.721C0.859911 13.5555 1.09064 13.4727 1.35727 13.4727H23.0156C23.2822 13.4727 23.513 13.5555 23.7078 13.721C23.9027 13.8865 24.0001 14.0825 24.0001 14.3091Z" fill="#08150A"/>
+            </svg>
+        </div>
+    </div>
+    </header>
+<!-- desktop -->
+    <nav>
+        <div id="main">
+
+        <ul class="ul1">
+            <li><a class="active" href="">Personal</a></li>
+            <li><a href="">Business</a></li>
+        </ul>
+        
+        <ul class="ul2">
+            <li><a class="new" href="">Quick Info <span>New</span></a></li>
+            <li><a href="">Glo Foundation</a></li>
+            <li><a href="">Support</a></li>
+            <li><a href="">Recharge ▾</a></li>
+            <li><a href="">Self Care</a></li>
+            <li><a href="">Glo Life</a></li>
+            <li><a href="">Sign In</a></li>
+        </ul>
+
+        <div>
+
+            <svg width="24" height="24" viewBox="0 0 24 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M23.3897 0H19.6419C18.9266 0 18.2138 0.539299 18.0193 1.22779L17.0069 4.81088C16.8911 4.77865 16.7693 4.76001 16.6425 4.76001H8.11967C7.70816 2.9252 6.06723 1.54977 4.1101 1.54977C1.84376 1.54977 0 3.39361 0 5.65979C0 7.73356 1.54432 9.4527 3.54312 9.72984C3.54223 9.75662 3.54239 9.78364 3.54508 9.81107L3.75751 11.9644C3.8328 12.7273 4.49223 13.3249 5.25885 13.3249H14.6565C15.3749 13.3249 16.0845 12.7816 16.2721 12.0882L17.4473 7.7421L19.194 1.55978C19.2415 1.39204 19.4674 1.22095 19.6418 1.22095H23.3896C23.7267 1.22095 24 0.94772 24 0.610516C24 0.273312 23.7268 0 23.3897 0ZM1.22087 5.65979C1.22087 4.06672 2.51694 2.77064 4.1101 2.77064C5.70325 2.77064 6.99924 4.06672 6.99924 5.65979C6.99924 7.25286 5.70317 8.54893 4.1101 8.54893C2.51702 8.54893 1.22087 7.25294 1.22087 5.65979ZM15.0936 11.7694C15.0488 11.9351 14.8281 12.104 14.6565 12.104H5.25885C5.12488 12.104 4.9857 11.9779 4.97252 11.8445L4.76269 9.71739C6.6163 9.42031 8.05879 7.87957 8.20636 5.98088H16.6424C16.6483 5.98088 16.6535 5.98112 16.6581 5.98145C16.6572 5.986 16.6561 5.99113 16.6545 5.99675L15.0936 11.7694Z" fill="#fff"/>
+                <path d="M7.04064 14.0201C5.9937 14.0201 5.14194 14.8719 5.14194 15.9188C5.14194 16.9658 5.9937 17.8175 7.04064 17.8175C8.08758 17.8175 8.93942 16.9658 8.93942 15.9188C8.93942 14.8719 8.08758 14.0201 7.04064 14.0201ZM7.04064 16.5967C6.66689 16.5967 6.36281 16.2926 6.36281 15.9188C6.36281 15.5451 6.66689 15.241 7.04064 15.241C7.41439 15.241 7.71855 15.5451 7.71855 15.9188C7.71855 16.2926 7.41439 16.5967 7.04064 16.5967Z" fill="#fff"/>
+                <path d="M13.061 14.0201C12.0141 14.0201 11.1624 14.8719 11.1624 15.9188C11.1624 16.9658 12.0141 17.8175 13.061 17.8175C14.108 17.8175 14.9597 16.9658 14.9597 15.9188C14.9597 14.8719 14.108 14.0201 13.061 14.0201ZM13.061 16.5967C12.6873 16.5967 12.3832 16.2926 12.3832 15.9188C12.3832 15.5451 12.6873 15.241 13.061 15.241C13.4348 15.241 13.7389 15.5451 13.7389 15.9188C13.7389 16.2926 13.4348 16.5967 13.061 16.5967Z" fill="#fff"/>
+                <path d="M4.72041 7.17171V6.2703H5.62207C5.95919 6.2703 6.2325 5.99707 6.2325 5.65986C6.2325 5.32266 5.95919 5.04943 5.62207 5.04943H4.72041V4.1477C4.72041 3.81049 4.4471 3.53726 4.10998 3.53726C3.77286 3.53726 3.49954 3.81049 3.49954 4.1477V5.04935H2.59814C2.26101 5.04935 1.9877 5.32258 1.9877 5.65978C1.9877 5.99699 2.26101 6.27022 2.59814 6.27022H3.49954V7.17162C3.49954 7.50883 3.77286 7.78206 4.10998 7.78206C4.4471 7.78206 4.72041 7.50883 4.72041 7.17171Z" fill="#B8D432"/>
+            </svg>
+
+            <a href="">Shop Now</a>
+
+            <div class="icons1">
+                <input maxlength="2" type="text" list="country" id="countrylst" />
+                <datalist id="country">
+                <option value="Ng" label="Nigeria">Nigeria</option>
+                <option value="Gh" label="Ghana">Ghana</option>
+                </datalist>
+            </div>
+        </div>
+        </div>
+
+        <div id="sub">
+            <div>
+                <img width="100%" src="Images/Glo.png" alt="">
+            </div>
+
+            <ol>
+                <div class="dd">
+                    <li><a href="">Voice</a></li>
+                    <div class="ddcont">
+                        <div class="dd-img">
+                            <img width="380px" src="Images/Dropdown/data.png" alt="">
+                            <span>Voice</span>
+                        </div>
+                        <div class="dd-list">
+                            <ul>
+                                <li class="have-cont" tabindex="1" title="Tariff Plans">Tariff Plan</li>
+                                <div class="ddcont-s">
+                                    <a href="">Glo Berekete Smart</a>
+                                    <a href="">Glo Super Talk Plan</a>
+                                </div>
+                                <li>eTopUp</li>
+                                <li>IDD</li>
+                                <li>Glo Voice Bundle</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="dd">
+                    <li><a href="">Data</a></li>
+                    <div class="ddcont">
+                        <div class="dd-img">
+                            <img width="380px" src="Images/Dropdown/data.png" alt="">
+                            <span>Data</span>
+                        </div>
+                        <div class="dd-list">
+                            <ul>
+                                <li class="have-cont" tabindex="1">Data Plans</li>
+                                <div class="ddcont-s">
+                                    <a href="">Youtube Data Plans</a>
+                                    <a href="">My-G Bundles</a>
+                                </div>
+                                <li>Data Sharing</li>
+                                <li>Data Gifting</li>
+                                <li>Data Calculator</li>
+                                <li>Glo Oga SIM</li>
+                                <li>Glo Flaxxi</li>
+                                <li>Glo WinBack</li>
+                                <li>Glo eSIM</li>
+                                <li>Glo My-G</li>
+                                <li>IDD</li>
+                                <li>Glo Voice Bundle</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="dd">
+                    <li><a href="">Devices</a></li>
+                    <div class="ddcont">
+                        <div class="dd-img">
+                            <img width="380px" src="Images/Dropdown/data.png" alt="">
+                            <span>Devices</span>
+                        </div>
+                        <div class="dd-list">
+                            <ul>
+                                <li>Glo MIFI Offer</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="dd">
+                    <li><a href="">Products & Services</a></li>
+                    <div class="ddcont">
+                        <div class="dd-img">
+                            <img width="380px" src="Images/Dropdown/data.png" alt="">
+                            <span>Products & Services</span>
+                        </div>
+                        <div class="dd-list">
+                            <ul>
+                                <li class="have-cont" tabindex="1">Lifestyle</li>
+                                <div class="ddcont-s">
+                                    <a href="">Borrow Me Credit</a>
+                                    <a href="">BorrowFor Others</a>
+                                    <a href="">Caller Tunes</a>
+                                    <a href="">Easy Shares</a>
+                                    <a href="">Missed Call Alert Service</a>
+                                    <a href="">Beep Call Services</a>
+                                </div>
+                                <li class="have-cont" tabindex="1">Entertainment</li>
+                                <div class="ddcont-s">
+                                    <a href="">Glo TV</a>
+                                    <a href="">Glo Cafe - Multichanel Self Care App</a>
+                                    <a href="">Glo GamerBox</a>
+                                    <a href="">Gaming Portal (Playwing)</a>
+                                    <a href="">KIDJO TV & STORES</a>
+                                    <a href="">Glo MyTube</a>
+                                </div>
+                                <li class="have-cont" tabindex="1">Storage</li>
+                                <div class="ddcont-s">
+                                    <a href="">Glo Cloud</a>
+                                </div>
+                                <li class="have-cont" tabindex="1">Roaming</li>
+                                <div class="ddcont-s">
+                                    <a href="">Prepaid</a>
+                                    <a href="">Postpaid</a>
+                                    <a href="">Data Roaming Bundles</a>
+                                    <a href="">voLTE</a>
+                                </div>
+                                <li class="have-cont" tabindex="1">Educational</li>
+                                <div class="ddcont-s">
+                                    <a href="">Busuu</a>
+                                    <a href="">Exam Preparation</a>
+                                </div>
+                                <li class="have-cont" tabindex="1">Bulk SMS & USSD</li>
+                                <div class="ddcont-s">
+                                    <a href="">Domestic SMS</a>
+                                    <a href="">USSD Bulk Capacity</a>
+                                </div>
+                                <li class="have-cont" tabindex="1">Lottery Services</li>
+                                <div class="ddcont-s">
+                                    <a href="">Green Lotto</a>
+                                    <a href="">July Services</a>
+                                </div>
+                                <li>Port To Glo</li>
+                                <li>Cash Token</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <li><a href="">Glo Lottery Services</a></li>
+                <li><a href="">*301#</a></li>
+                <li><a href="">Money Master PSB</a></li>
+                <li><a href="">Find A Store</a></li>
+            </ol>
+            
+            <div>
+                <?xml version="1.0" encoding="UTF-8"?>
+                <svg width="30px" height="30px" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                    <title>Search</title>
+                    <desc>Created with Sketch</desc>
+                    <defs></defs>
+                    <g id="icon-search" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+                        <circle id="Oval-2" stroke="#006837" stroke-width="3" cx="10.5" cy="10.5" r="7"></circle>
+                        <path d="M15.5,15.5 L21.5,21.5" id="Line" stroke="#006837" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </g>
+                </svg>
+            </div>
+        </div>
+
+    </nav>
+
+    <main>
+        <article id="first-slider" class="swiper mySwiper">
+            <div class="slider1 swiper-wrapper">
+            <!-- <img class="swiper-slide" width="100%" src="Images/Banner1.avif" alt=""> -->
+            <!-- <img class="swiper-slide" width="100%" src="Images/Banner2.avif" alt=""> -->
+            <!-- <img class="swiper-slide" width="100%" src="Images/Banner3.avif" alt=""> -->
+            <!-- <img class="swiper-slide" width="100%" src="Images/Banner4.avif" alt=""> -->
+            <img id="swiperImg" class="swiper-slide" width="100%" src="Images/new1.webp" alt="">
+            <img id="swiperImg" class="swiper-slide" width="100%" src="Images/new2.webp" alt="">
+            <img id="swiperImg" class="swiper-slide" width="100%" src="Images/new3.webp" alt="">
+            <img id="swiperImg" class="swiper-slide" width="100%" src="Images/new4.jfif" alt="">
+            <img id="swiperImg" class="swiper-slide" width="100%" src="Images/new5.webp" alt="">
+            </div>
+            <div class="swiper-pagination0"></div>
+        </article>
+
+        <form id="recharge-form">
+            <h1>Quick Topup</h1>
+            <input type="text" maxlength="11" placeholder="Glo Phone Number">
+            <input type="text" placeholder="Top Up Amount">
+            <button>Recharge</button>
+        </form>
+
+        <section class="sect1">
+            <h1>OUR SERVICES</h1>
+            <div class="grid">
+                <div class="card card1">
+                    <img src="Images/home_grid/buy_data.png" alt="">
+                    <div>
+                        <h2>Buy Data</h2>
+                        <p>Buy from our variety of unmatched plans to enjoy the superfast speed that gives you the unfair advantage.</p>
+                        <img src="Images/SVGs/arrow-right.svg" alt="">
+                    </div>
+                </div>
+                <div class="card card2">
+                    <img src="Images/home_grid/tariff.png" alt="">
+                    <div>
+                        <h2>Tariff Plans</h2>
+                        <p>Choose from our diverse range of voice/SMS plans that suites your budget, style and other preferences.</p>
+                        <img src="Images/SVGs/arrow-right.svg" alt="">
+                    </div>
+                </div>
+                <div class="card card3">
+                    <img src="Images/home_grid/borrow_data.png" alt="">
+                    <div>
+                        <h2>Borrow Data</h2>
+                        <p>For when you run out of data and can't buy immediately use "Borrow Me Data" to borrow now and pay later.</p>
+                        <img src="Images/SVGs/arrow-right.svg" alt="">
+                    </div>
+                </div>
+                <div class="card card4">
+                    <img src="Images/home_grid/share_data.png" alt="">
+                    <div>
+                        <h2>Share Data</h2>
+                        <p>For when you run out of data and can't buy immediately use "Borrow Me Data" to borrow now and pay later.</p>
+                        <img src="Images/SVGs/arrow-right.svg" alt="">
+                    </div>
+                </div>
+                <div class="card card5">
+                    <img src="Images/home_grid/glo_business.png" alt="">
+                    <div>
+                        <h2>Glo Business</h2>
+                        <p>Enterprise grade solutions and services for corporate organisations, SMEs and public sectors.</p>
+                        <img src="Images/SVGs/arrow-right.svg" alt="">
+                    </div>
+                </div>
+                <div class="card card6">
+                    <img src="Images/home_grid/gift_data.png" alt="">
+                    <div>
+                        <h2>Gift Data</h2>
+                        <p>Send Glo data from your current balance to anyone on the Glo network instantly at no cost.</p>
+                        <img src="Images/SVGs/arrow-right.svg" alt="">
+                    </div>
+                </div>
+                <div class="card card7">
+                    <img src="Images/home_grid/entertainment.png" alt="">
+                    <div>
+                        <h2>Entertainment</h2>
+                        <p>Enjoy amazing entertainment value added services on your phone and other devices.</p>
+                        <img src="Images/SVGs/arrow-right.svg" alt="">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="green">
+            <div class="box">
+                <div>
+                    <h1>GloWorld Shop</h1>
+                    <p>Enjoy great SIM and data plan deals and special offers bundled with any smartphone of your choice at any Gloworld Shop.</p>
+                    <button>View All Products</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="sect3">
+            <h1>Find  A Store</h1>
+            <p>Input your Location and see the Gloworld or GloZone Shop nearest to you.</p>
+            <div>
+                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" style="color: rgb(21, 214, 0);"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="currentColor"></path> <circle cx="12" cy="9" r="2" fill="white"></circle></svg>
+                <p>Allow location access to see the nearest sores and get accurate directions.</p>
+                <button>Allow Location Access</button>
+            </div>
+        </section>
+
+        <section class="sect4">
+            <img width="100%" src="Images/glo-tv.jpg" alt="">
+            <div>
+                <img width="150px" src="Images/glo-tv-logo.png" alt="">
+                <p>Enjoy unlimited access to movies and TV shows or stream right to your PC, mobile or tablet.</p>
+                <button>Watch Now</button>
+            </div>
+        </section>
+        
+        <section class="sect5">
+            <h1>Latest News</h1>
+            <p>Get to know the latest news fron Glo, ranging fron our products and services to our growth over the last decade.</p>
+            <div class="swiper mySwiper2">
+                <div id="news" class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <img width="100%" src="Images/News/news7.png" alt="">
+                        <h2>Glo Upgrades Data Bundles - More Data</h2>
+                        <p>31 OCT, 2025</p>
+                    </div>
+                    <div class="swiper-slide">
+                        <img width="100%" src="Images/News/news8.png" alt="">
+                        <h2>Ofala 2025 ends on a high as Glo</h2>
+                        <p>28 OCT, 2025</p>
+                    </div>
+                    <div class="swiper-slide">
+                        <img width="100%" src="Images/News/news10.png" alt="">
+                        <h2>Talkmasta, Welcome Bonus</h2>
+                        <p>23 SEP, 2025</p>
+                    </div>
+                    <div class="swiper-slide">
+                        <img style="object-fit: contain;" width="100%" src="Images/News/glo_news.png" alt="">
+                        <h2>Glo strenghtens network infrastructure</h2>
+                        <p>23 AUG, 2025</p>
+                    </div>
+                    <div class="swiper-slide">
+                        <img width="100%" src="Images/News/news2.png" alt="">
+                        <h2>FG, HUAWEI, GLO BRING DIGITAL LEARNING</h2>
+                        <p>2 JUN, 2025</p>
+                    </div>
+                    <div class="swiper-slide">
+                        <img width="100%" src="Images/News/news1.png" alt="">
+                        <h2>Ghanian President, Tinibu Celebrtes</h2>
+                        <p>6 MAY, 2025</p>
+                    </div>
+                    <div class="swiper-slide">
+                        <img width="100%" src="Images/News/news4.png" alt="">
+                        <h2>Tantalising prizes for customer</h2>
+                        <p>8 NOV, 2025</p>
+                    </div>
+                    <div class="swiper-slide">
+                        <img width="100%" src="Images/News/news5.png" alt="">
+                        <h2>My-G: The Youth-centric offer for ...</h2>
+                        <p>26 OCT, 2024</p>
+                    </div>
+                    <div class="swiper-slide">
+                        <img width="100%" src="Images/News/news6.png" alt="">
+                        <h2>MY-G DATA BUNDLES: EXCITING</h2>
+                        <p>13 AUG, 2024</p>
+                    </div>
+                    <div class="swiper-slide">
+                        <img width="100%" src="Images/News/news11.png" alt="">
+                        <h2>Glo EVC reveals plans to support</h2>
+                        <p>13 MAY, 2024</p>
+                    </div>
+                    <div class="swiper-slide">
+                        <img width="100%" src="Images/News/news12.png" alt="">
+                        <h2>Glo 1 continue to deliver uninterrupted</h2>
+                        <p>3 APR, 2024</p>
+                    </div>
+                    <div class="swiper-slide">
+                        <img width="100%" src="Images/News/news9.png" alt="">
+                        <h2>Glo Naija Comedy Service</h2>
+                        <p>2 APR, 2024</p>
+                    </div>
+                    <div class="swiper-slide">
+                        <img width="100%" src="Images/News/news9.png" alt="">
+                        <h2>Sports lovers get Korrect Predict</h2>
+                        <p>2 APR, 2024</p>
+                    </div>
+                    <div class="swiper-slide">
+                        <img width="100%" src="Images/News/news9.png" alt="">
+                        <h2>After 3 hours of doubting, Glo promo</h2>
+                        <p>20 JAN, 2023</p>
+                    </div>
+                    <div class="swiper-slide">
+                        <img width="100%" src="Images/News/news9.png" alt="">
+                        <h2>Glo delights winners of 'Festival of ...</h2>
+                        <p>17 JAN, 2023</p>
+                    </div>
+                </div>
+            </div>
+            <button>See All</button>
+        </section>
+
+        <section class="sect6">
+            <img width="100%" src="Images/glo-cafe.png" alt="">
+            <div>
+                <div class="child1"></div>
+                <div class="child2">
+                    <h1>GLO CAFE - Where it all Goes Down</h1>
+                    <p>Glo Cafe app is a one-stop destination for managing your Globacom account, bill payments, mobile recharges and entertainment. The Glo Cafe App gives you the power to manage all your connections and services through one application.</p>
+                    <div class="imgs">
+                    <img width="150px" src="Images/appstore.png" alt="">
+                    <img width="150px" src="Images/playstore.png" alt="">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <article class="foot">
+            <div class="fmenu">
+                <div>
+                    <h2>Our Offerings</h2>
+                    <ul>
+                        <li><a href="">Voice Plans</a></li>
+                        <li><a href="">Data Plans</a></li>
+                        <li><a href="">iGloWorld</a></li>
+                        <li><a href="">Products & Services</a></li>
+                        <li><a href="">Money Mobile PSB</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h2>Support</h2>
+                    <ul>
+                        <li><a href="">Contact Us</a></li>
+                        <li><a href="">SIM Activation Outlets</a></li>
+                        <li><a href="">iMy Account</a></li>
+                        <li><a href="">Find A Store</a></li>
+                        <li><a href="">Track Order</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h2>Our Company</h2>
+                    <ul>
+                        <li><a href="">About Glo</a></li>
+                        <li><a href="">Careers</a></li>
+                        <li><a href="">Terma & Conditions</a></li>
+                        <li><a href="">Privacy & Cookie Policy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h2>iGloWorld</h2>
+                    <ul>
+                        <li><a href="">Terms of Use</a></li>
+                        <li><a href="">Return Policy</a></li>
+                        <li><a href="">Warranty</a></li>
+                        <li><a href="">Delivery & Payment</a></li>
+                        <li><a href="">Frequently Asked Questions</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h2>Useful Links</h2>
+                    <ul>
+                        <li><a href="">Press Release</a></li>
+                        <li><a href="">Port to Glo</a></li>
+                        <li><a href="">Test Internet Speed</a></li>
+                        <li><a href="">Blog</a></li>
+                        <li><a href="">NIN</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="last1">
+                <p>&copy;2025 Globacom Limited. All Rights Reserved.</p>
+                <div id="svgs">
+                    <svg style="--accent-color:#0866FF;" width="24" height="24" viewBox="0 0 19 19" fill="#fff"  xmlns="http://www.w3.org/2000/svg">
+                    <path d="M16.2168 0H2.7832C1.24867 0 0 1.24867 0 2.7832V16.2168C0 17.7513 1.24867 19 2.7832 19H8.38672V12.2832H6.16016V8.94336H8.38672V6.67969C8.38672 4.83799 9.88486 3.33984 11.7266 3.33984H15.1035V6.67969H11.7266V8.94336H15.1035L14.5469 12.2832H11.7266V19H16.2168C17.7513 19 19 17.7513 19 16.2168V2.7832C19 1.24867 17.7513 0 16.2168 0Z" fill="inherit"/>
+                    </svg>
+
+                    <svg style="--accent-color:royalblue;" width="24" height="24" viewBox="0 0 20 16" fill="#fff" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M19.7262 1.95644C19.0026 2.27383 18.2316 2.48421 17.4278 2.58635C18.2547 2.09264 18.8859 1.31681 19.1826 0.381674C18.4116 0.841337 17.5604 1.16602 16.6532 1.34721C15.9212 0.567728 14.8778 0.0849609 13.7396 0.0849609C11.5313 0.0849609 9.75342 1.8774 9.75342 4.07478C9.75342 4.39095 9.78017 4.69496 9.84584 4.98438C6.5297 4.82265 3.5954 3.23329 1.6242 0.812152C1.28006 1.40923 1.0782 2.09264 1.0782 2.82834C1.0782 4.20976 1.78958 5.43432 2.84997 6.14327C2.20911 6.13111 1.58042 5.94505 1.0478 5.65199C1.0478 5.66415 1.0478 5.67996 1.0478 5.69576C1.0478 7.63413 2.43043 9.24416 4.24355 9.61506C3.91886 9.70383 3.565 9.74639 3.19775 9.74639C2.94238 9.74639 2.68458 9.7318 2.44259 9.67829C2.95941 11.2579 4.42595 12.4192 6.16975 12.4569C4.81265 13.5185 3.08952 14.1582 1.22412 14.1582C0.897007 14.1582 0.583269 14.1436 0.269531 14.1035C2.03644 15.2429 4.13045 15.8935 6.38864 15.8935C13.7286 15.8935 17.7416 9.81327 17.7416 4.54296C17.7416 4.36663 17.7355 4.19639 17.727 4.02736C18.5186 3.46555 19.1838 2.76389 19.7262 1.95644Z" fill="inherit"/>
+                    </svg>
+
+                    <svg style="--accent-color:pink;" width="24" height="24" viewBox="0 0 20 20" fill="#fff" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M19.9464 5.72141C19.9008 4.6874 19.7336 3.97653 19.494 3.36056C19.2469 2.70671 18.8668 2.12132 18.3687 1.63469C17.8821 1.14048 17.2928 0.756459 16.6465 0.513216C16.027 0.273686 15.3198 0.106475 14.2858 0.060885C13.2441 0.0114345 12.9134 0 10.2713 0C7.62917 0 7.29846 0.0114345 6.26059 0.057024C5.22659 0.102614 4.51572 0.269973 3.89989 0.509355C3.24589 0.756459 2.66051 1.13662 2.17387 1.63469C1.67966 2.12132 1.29579 2.71057 1.0524 3.35684C0.81287 3.97653 0.645659 4.68354 0.60007 5.71755C0.550619 6.75928 0.539185 7.08999 0.539185 9.7321C0.539185 12.3742 0.550619 12.7049 0.596209 13.7428C0.641798 14.7768 0.809158 15.4877 1.04869 16.1036C1.29579 16.7575 1.67966 17.3429 2.17387 17.8295C2.66051 18.3237 3.24976 18.7077 3.89603 18.951C4.51572 19.1905 5.22273 19.3577 6.25688 19.4033C7.2946 19.4491 7.62546 19.4603 10.2676 19.4603C12.9097 19.4603 13.2404 19.4491 14.2783 19.4033C15.3123 19.3577 16.0231 19.1905 16.639 18.951C17.9468 18.4453 18.9808 17.4113 19.4865 16.1036C19.7258 15.484 19.8932 14.7768 19.9388 13.7428C19.9844 12.7049 19.9958 12.3742 19.9958 9.7321C19.9958 7.08999 19.9919 6.75928 19.9464 5.72141ZM18.1939 13.6668C18.152 14.6172 17.9924 15.1304 17.8593 15.4725C17.5323 16.3203 16.8595 16.9932 16.0117 17.3202C15.6696 17.4532 15.1526 17.6129 14.2059 17.6546C13.1795 17.7003 12.8717 17.7116 10.2751 17.7116C7.67862 17.7116 7.36692 17.7003 6.3442 17.6546C5.3938 17.6129 4.88058 17.4532 4.53844 17.3202C4.11655 17.1642 3.73253 16.9171 3.42083 16.594C3.09769 16.2784 2.85059 15.8983 2.69466 15.4764C2.56161 15.1342 2.40197 14.6172 2.36024 13.6706C2.3145 12.6442 2.30322 12.3362 2.30322 9.73967C2.30322 7.14315 2.3145 6.83145 2.36024 5.80888C2.40197 4.85848 2.56161 4.34526 2.69466 4.00312C2.85059 3.58108 3.09769 3.19721 3.42469 2.88536C3.7401 2.56222 4.12026 2.31512 4.5423 2.15934C4.88444 2.02628 5.40152 1.86665 6.34806 1.82477C7.37449 1.77918 7.68248 1.76774 10.2789 1.76774C12.8792 1.76774 13.1871 1.77918 14.2098 1.82477C15.1602 1.86665 15.6734 2.02628 16.0156 2.15934C16.4374 2.31512 16.8215 2.56222 17.1332 2.88536C17.4563 3.20092 17.7034 3.58108 17.8593 4.00312C17.9924 4.34526 18.152 4.86219 18.1939 5.80888C18.2395 6.83531 18.2509 7.14315 18.2509 9.73967C18.2509 12.3362 18.2395 12.6403 18.1939 13.6668Z" fill="inherit"/>
+                    <path d="M10.2714 4.73291C7.51157 4.73291 5.27234 6.97199 5.27234 9.73202C5.27234 12.492 7.51157 14.7311 10.2714 14.7311C13.0315 14.7311 15.2706 12.492 15.2706 9.73202C15.2706 6.97199 13.0315 4.73291 10.2714 4.73291ZM10.2714 12.9748C8.48098 12.9748 7.02865 11.5226 7.02865 9.73202C7.02865 7.9414 8.48098 6.48922 10.2714 6.48922C12.0621 6.48922 13.5142 7.9414 13.5142 9.73202C13.5142 11.5226 12.0621 12.9748 10.2714 12.9748Z" fill="inherit"/>
+                    <path d="M16.6352 4.53523C16.6352 5.17972 16.1126 5.70229 15.468 5.70229C14.8235 5.70229 14.3009 5.17972 14.3009 4.53523C14.3009 3.89059 14.8235 3.36816 15.468 3.36816C16.1126 3.36816 16.6352 3.89059 16.6352 4.53523Z" fill="inherit"/>
+                    </svg>
+
+                    <svg style="--accent-color:grey;" width="24" height="24" viewBox="0 0 18 20" fill="#fff" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M17.088 4.87252C15.9757 4.87252 14.9494 4.50403 14.1253 3.88241C13.1801 3.1698 12.501 2.12449 12.2611 0.919688C12.2018 0.622007 12.1698 0.31481 12.1667 0H8.98931V8.68222L8.98551 13.4379C8.98551 14.7093 8.15756 15.7873 7.00985 16.1665C6.67677 16.2765 6.31704 16.3286 5.94247 16.3081C5.46435 16.2818 5.01631 16.1376 4.62689 15.9046C3.79818 15.409 3.23632 14.5098 3.22109 13.4813C3.19711 11.8737 4.4967 10.5631 6.10311 10.5631C6.4202 10.5631 6.72474 10.6149 7.00985 10.7089V8.33581V7.48274C6.70913 7.4382 6.40307 7.41498 6.09359 7.41498C4.3353 7.41498 2.69082 8.14586 1.51533 9.46258C0.626853 10.4576 0.0939214 11.7272 0.0116976 13.0583C-0.0960307 14.8071 0.543868 16.4695 1.78484 17.696C1.96718 17.8761 2.15865 18.0432 2.35888 18.1973C3.42284 19.0161 4.72358 19.46 6.09359 19.46C6.40307 19.46 6.70913 19.4372 7.00985 19.3926C8.28965 19.203 9.47048 18.6172 10.4023 17.696C11.5474 16.5643 12.1801 15.0618 12.1869 13.4626L12.1705 6.36092C12.7168 6.78232 13.3141 7.13101 13.9551 7.40166C14.9521 7.82229 16.0092 8.03547 17.0971 8.03509V5.72787V4.87176C17.0979 4.87252 17.0887 4.87252 17.088 4.87252Z" fill="inherit"/>
+                    </svg>
+
+                    <svg style="--accent-color:rgb(0, 140, 255);" width="24" height="24" viewBox="0 0 19 19" fill="#fff" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M17.6297 0H1.37029C0.613464 0 0 0.613464 0 1.37029V17.6297C0 18.3865 0.613464 19 1.37029 19H17.6297C18.3865 19 19 18.3865 19 17.6297V1.37029C19 0.613464 18.3865 0 17.6297 0V0ZM6.73941 14.3613H4.42573V7.40057H6.73941V14.3613ZM5.58264 6.45007H5.56757C4.79117 6.45007 4.28903 5.91561 4.28903 5.24764C4.28903 4.5646 4.80653 4.04492 5.59801 4.04492C6.38948 4.04492 6.87654 4.5646 6.89162 5.24764C6.89162 5.91561 6.38948 6.45007 5.58264 6.45007ZM15.0821 14.3613H12.7687V10.6375C12.7687 9.70164 12.4337 9.06339 11.5965 9.06339C10.9574 9.06339 10.5768 9.49391 10.4095 9.90951C10.3483 10.0582 10.3334 10.2661 10.3334 10.4741V14.3613H8.01983C8.01983 14.3613 8.05013 8.0536 8.01983 7.40057H10.3334V8.38614C10.6408 7.91183 11.1909 7.2372 12.4184 7.2372C13.9407 7.2372 15.0821 8.23205 15.0821 10.37V14.3613Z" fill="inherit"/>
+                    </svg>
+
+                    <svg style="--accent-color:red;" width="30" height="30" viewBox="0 0 24 20" fill="#fff" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M22.6348 13.3362C22.3759 14.3035 21.617 15.0661 20.6547 15.3266C18.8966 15.8101 11.864 15.8101 11.864 15.8101C11.864 15.8101 4.83174 15.8101 3.07364 15.3449C2.12979 15.0847 1.35242 14.3034 1.09353 13.3362C0.630859 11.5693 0.630859 7.90506 0.630859 7.90506C0.630859 7.90506 0.630859 4.22234 1.09353 2.47395C1.3527 1.50672 2.11128 0.744154 3.07378 0.483673C4.85026 5.91278e-05 11.8643 5.91278e-05 11.8643 5.91278e-05C11.8643 5.91278e-05 18.8966 5.91278e-05 20.6547 0.465204C21.6172 0.725549 22.3759 1.48811 22.6351 2.45534C23.0976 4.22234 23.0976 7.88645 23.0976 7.88645C23.0976 7.88645 23.1161 11.5693 22.6348 13.3362ZM9.62502 4.5199V11.2902L15.4729 7.90506L9.62502 4.5199Z" fill="inherit"/>
+                    </svg>
+               </div>
+            </div>
+        </article>
+<footer>
+    <img width="110px" src="Images/Agent.png" alt="">
+    <div>
+        <img onclick="openForm()" width="40px" src="Images/message.png" alt="">
+        <div class="fill">
+            <form action="">
+        <div>
+            <p>Please fill in the details to continue</p>
+            <input type="text" name="Name" id="name" placeholder="Name">
+            <input type="tel" name="Phone" id="phone" placeholder="Glo Phone Number">
+            <input type="email" name="Email" id="email" placeholder="Email">
+            <div><input type="checkbox" name="Subscribe" id="subscribe" checked><label for="subscribe">Subscribe to Receive Emails on Discounts, Offers and Promotions</label></div>
+        </div>
+        <hr>
+        <div>
+            <button type="submit">Continue</button>
+            <button onclick="closeForm()" type="button">Close</button>
+        </div>
+            </form>
+        </div>
+        <p>&copy; 2026 Voclacom</p>
+    </div>
+</footer>
+
+    </main>
+<!-- Sidebar -->
+ <aside id="aside">
+    <div class="svg">
+        <svg onclick="closeSidebar()"
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 -960 960 960"
+          height="30px"
+          width="30px"
+          fill="#000"
+          >
+          <path
+          d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"
+          />
+        </svg>
+    </div>
+    <h2>Personal</h2>
+    <p onclick="showSubmenu(this)"><span>Voice</span><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z"/></svg></p>
+    <div class="subMenu">
+        <button onclick="closeSubmenu(this)"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z"/></svg><span>Voice</span></button>
+        <p><span>Voice Overview</span></p>
+        
+        <p onclick="showSubmenu2(this)"><span>Tariff Plans<svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z"/></svg></span></p>
+        <section>
+            <button onclick="closeSubmenu2(this)"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z"/></svg><span>Tariff Plans</span></button>
+            <p>Tariff Overview</p>
+            <p>Glo Super Talk Plan</p>
+            <p>Glo Talkmasta 6 for 6</p>
+        </section>
+        
+        <p onclick="showSubmenu2(this)"><span>eTopUp<svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z"/></svg></span></p>
+        <section>
+            <button onclick="closeSubmenu2(this)"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z"/></svg></button>
+            <p>eTopUp Overview</p>
+            <p>Glo Simple Recharge</p>
+        </section>
+        
+        <p onclick="showSubmenu2(this)"><span>IDD<svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z"/></svg></span></p>
+        <section>
+            <button onclick="closeSubmenu2(this)"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z"/></svg></button>
+            <p>IDD Overview</p>
+            <p>International Calling</p>
+            <p>IDD SMS RATES</p>
+            <p>IDD Packs</p>
+        </section>
+        
+        <p><span>Glo Voice Bundle</span></p>
+    </div>
+    <p onclick="showSubmenu(this)"><span>Data</span><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z"/></svg></p>
+    <div class="subMenu">
+        <button onclick="closeSubmenu(this)"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z"/></svg><span>Data</span></button>
+        <p><span>Data Overview</span></p>
+        
+        <p onclick="showSubmenu2(this)"><span>Data Plans<svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z"/></svg></span></p>
+        <section>
+            <button onclick="closeSubmenu2(this)"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z"/></svg></button>
+            <p>Data Plans Overview</p>
+            <p>Youtube Data Plan</p>
+            <p>Glo Revised Data Bundles</p>
+            <p>My-G Bundles</p>
+            <p>Glo Tuesday Dat Fiesta</p>
+            <p>Glo Combo Pack</p>
+        </section>
+        
+        <p><span>Data Sharing</span></p>
+        <p><span>Data Giftng</span></p>
+        <p><span>Data Calculator</span></p>
+        <p><span>Glo Oga Sim</span></p>
+        <p><span>Glo Flexi</span></p>
+        <p><span>Glo WinBack</span></p>
+        <p><span>Glo eSIM</span></p>
+        <p><span>Glo My-G</span></p>
+        <p><span>Glo Always On</span></p>
+        
+    </div>
+    <p onclick="showSubmenu(this)"><span>Devices</span><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z"/></svg></p>
+    <div class="subMenu">
+        <button onclick="closeSubmenu(this)"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z"/></svg><span>Devices</span></button>
+        <p><span>Devices Overview</span></p>
+        <p><span>Glo MiFi Offer</span></p>
+        <p><span>Glo Unlimited Router Data Bundles</span></p>
+        
+    </div>
+    <p onclick="showSubmenu(this)"><span>Products and Services</span><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z"/></svg></p>
+    <div class="subMenu">
+        <button onclick="closeSubmenu(this)"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z"/></svg><span>Products & Services</span></button>
+        <p><span>Products & Services Overview</span></p>
+        
+        <p onclick="showSubmenu2(this)"><span>Lifestyle<svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z"/></svg></span></p>
+        <section>
+            <button onclick="closeSubmenu2(this)"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z"/></svg></button>
+            <p>Lifestyle Overview</p>
+            <p>Borrow Me Credit</p>
+            <p>Borrow for Others</p>
+            <p>EasyShare</p>
+            <p>Caller Tunes</p>
+            <p>Missed Call Alert Service</p>
+            <p>Beep Call Service</p>
+        </section>
+        
+        <p onclick="showSubmenu2(this)"><span>Entertainment<svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z"/></svg></span></p>
+        <section>
+            <button onclick="closeSubmenu2(this)"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z"/></svg></button>
+            <p>Entertainment Overview</p>
+            <p>Glo TV</p>
+            <p>Glo Cafe - Multi-Channel Self Care App</p>
+            <p>Glo GameBox</p>
+            <p>Gaming Portal (Playwing)</p>
+            <p>KIDJO TV & STORIES</p>
+            <p>Glo MyTube</p>
+        </section>
+        
+        <p onclick="showSubmenu2(this)"><span>Educational<svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z"/></svg></span></p>
+        <section>
+            <button onclick="closeSubmenu2(this)"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z"/></svg></button>
+            <p>Educational Overview</p>
+            <p>Busuu</p>
+            <p>Exam Preparation</p>
+        </section>
+        
+        <p onclick="showSubmenu2(this)"><span>Roaming<svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z"/></svg></span></p>
+        <section>
+            <button onclick="closeSubmenu2(this)"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z"/></svg></button>
+            <p>Roaming Overview</p>
+            <p>Prepaid</p>
+            <p>Postpaid</p>
+            <p>Data Roaming Bundles</p>
+            <p>volTE</p>
+        </section>
+        
+        <p onclick="showSubmenu2(this)"><span>Bulk SMS and USSD<svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z"/></svg></span></p>
+        <section>
+            <button onclick="closeSubmenu2(this)"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z"/></svg></button>
+            <p>Bulk SMS and USSD Overview</p>
+            <p>Domestic SMS</p>
+            <p>USSD Bulk Capacity</p>
+        </section>
+        
+        <p onclick="showSubmenu2(this)"><span>Lottery Services<svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z"/></svg></span></p>
+        <section>
+            <button onclick="closeSubmenu2(this)"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z"/></svg></button>
+            <p>Lottery Services Overview</p>
+            <p>Green Lotto</p>
+        </section>
+        
+        <p><span>Port To Glo</span></p>
+        <p><span>CashToken</span></p>
+        
+    </div>
+    <p><span>Glo Lottery Services</span></p>
+    <p><span>*301#</span></p>
+    <p><span>Money Master PSB</span></p>
+    <p><span>Find A Store</span></p>
+
+
+ </aside>
+
+ <div id="overlay" onclick="closeSidebar()"></div>
+ <script src="Scripts/sidebar.js"></script>
+
+<!-- pop-up -->
+<script>
+    function send_message(){
+        window.open("message_popup.html","Send Message","width=500,height=300,top=200,left=420")
+    }
+    const form=document.querySelector('footer .fill')
+    function openForm(){
+        form.style.display='flex'
+    }
+    function closeForm(){
+        form.style.display='none'
+    }
+
+</script>
+
+<script src="Scripts/swiper.js"></script>
+  
+  <script>
+     var swiper = new Swiper(".mySwiper", {
+      slidesPerView:"1" ,
+      spaceBetween: 0,
+      pagination: {
+        el: ".swiper-pagination0",
+        clickable: true,
+      },
+      centeredSlides: false,
+      autoplay: {
+          delay: 6000,
+          disableOnInteraction: false,
+        },
+        pagination: {
+            el: ".swiper-pagination0",
+            clickable: true,
+        },
+      navigation: {
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev",
+        },
+        breakpoints:{
+            // 768:{slidesPerView:2.5},
+            // 1200:{slidesPerView:3.15},
+        },
+    });
+  </script> 
+  <script>
+     var swiper = new Swiper(".mySwiper2", {
+      slidesPerView:"1" ,
+      spaceBetween: 16,
+      speed:500,
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+      },
+      centeredSlides: false,
+      autoplay: {
+          delay: 5000,
+          disableOnInteraction: false,
+        },
+        pagination: {
+            el: ".swiper-pagination",
+            clickable: true,
+        },
+      navigation: {
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev",
+        },
+        breakpoints:{
+            600:{slidesPerView:2},
+            900:{slidesPerView:3},
+        },
+    });
+  </script> 
+</body>
+</html>

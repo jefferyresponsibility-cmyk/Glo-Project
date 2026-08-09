@@ -1,0 +1,530 @@
+html {
+  scroll-behavior: smooth;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif !important;
+}
+body::selection {
+  color: #fff;
+  background-color: green;
+}
+body {
+  max-width: 1600px;
+  margin: auto;
+}
+header {
+  display: none;
+  position: sticky;
+  top: 0;
+  left: 0;
+  align-items: start;
+  background-color: #fff;
+  z-index: 2;
+}
+header * {
+  flex-shrink: 0;
+}
+header .parent {
+  margin: auto;
+  max-width: 90%;
+  padding: 0.5em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1em;
+}
+header .glo1 {
+  width: 65px;
+  margin-right: auto;
+}
+header .icons1,
+nav .icons1 {
+  width: 60px;
+}
+header input,
+nav input {
+  padding: 0.5em;
+  border-radius: 50px;
+  width: 100%;
+  border: none;
+  outline-color: green;
+}
+header .icons2 {
+  display: flex;
+  gap: 0.25em;
+  & svg {
+    width: 28px;
+    height: 28px;
+  }
+}
+header .homebtn {
+  padding: 1em;
+  border-radius: 30px;
+  & svg {
+    width: 28px;
+    height: 28px;
+  }
+  &:hover {
+    background-color: #f1f1f149;
+  }
+}
+nav {
+  display: flex;
+  flex-direction: column;
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  align-self: start;
+}
+nav #main {
+  background-color: #4bb44e;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  /* & >*{
+        border: solid 1px;
+        } */
+}
+nav #main ul,
+nav #main > div {
+  display: flex;
+  list-style-type: none;
+  font-size: 0.85em;
+}
+nav #main ul li {
+  background-color: inherit;
+}
+nav #main ul li a {
+  transition: all 0.3s ease;
+  display: block;
+  padding: 1.25em 1.8em;
+  text-decoration: none;
+  color: #fff;
+  &:hover {
+    background-color: #f1f1f149;
+  }
+}
+nav #main ul.ul1 {
+  margin-left: 5%;
+  & a.active {
+    background-color: #fff;
+    color: #4bb44e;
+  }
+}
+nav #main ul.ul2 {
+  align-items: center;
+  justify-content: center;
+  & li .new {
+    position: relative;
+    & span {
+      font-size: 0.8em;
+      position: absolute;
+      color: #4bb44e;
+      background-color: #fff;
+      padding: 0.5em;
+      border-radius: 50%;
+      top: 5px;
+      right: -8px;
+    }
+  }
+}
+nav #main > div {
+  background-color: #006837;
+  padding: 0 2em;
+  align-items: center;
+  justify-content: space-evenly;
+  & a {
+    padding: 1.25em 0.5em;
+    color: white;
+    text-decoration: none;
+  }
+  & svg {
+    margin: 0 0.5em;
+  }
+  & .icons1 {
+    flex-grow: 0;
+    flex-shrink: 0;
+  }
+}
+nav #sub {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  position: relative;
+  background-color: #fff;
+  & > div:first-child {
+    flex: 0 0 70px;
+  }
+}
+nav #sub > ol {
+  list-style: none;
+  display: flex;
+}
+nav #sub > ol a {
+  transition: all 0.3s ease;
+  display: block;
+  padding: 2em 1em;
+  border-bottom: transparent solid 4px;
+  text-decoration: none;
+  color: #000;
+  font-size: 0.88em;
+  &:hover {
+    color: #006837;
+    border-bottom: #006837 solid 4px;
+    background-color: #f1f1f1;
+  }
+}
+nav #sub ol .dd:hover .ddcont {
+  visibility: visible;
+  opacity: 1;
+  transition: all 0.3s ease;
+}
+nav #sub ol .dd {
+  /* position: relative; */
+  transition: all 0.3s ease;
+}
+nav #sub ol .ddcont {
+  border-top: #1f1f1f solid 1px;
+  transition: all 0.3s ease;
+  position: absolute;
+  visibility: hidden;
+  left: 200px;
+  opacity: 1;
+  z-index: 5;
+  display: flex;
+  width: 910px;
+  height: 420px;
+  background-color: #fff;
+}
+.ddcont .dd-list {
+  padding: 1em 2em;
+  width: 280px;
+  height: 420px;
+  overflow-y: scroll;
+  & ul {
+    list-style-type: none;
+    & li {
+      padding: 1em;
+      position: relative;
+      cursor: pointer;
+      font-size: 0.9em;
+      border-bottom: #bbbbbb solid 3px;
+      &:hover,
+      &:focus {
+        color: #006837;
+        background-color: #f1f1f1;
+      }
+    }
+    & .have-cont {
+      background-repeat: no-repeat;
+      background-size: 30px;
+      background-position: top 0.6em right 1em;
+      background-image: url(../Images/SVGs/right_arrow.svg);
+    }
+  }
+}
+#sub .ddcont .dd-list .ddcont-s {
+  transition: all 0.5s ease;
+  visibility: hidden;
+  opacity: 0;
+  position: absolute;
+  top: 0;
+  right: 10px;
+  padding: 1em;
+  background-color: #000;
+  width: 230px;
+  height: 420px;
+  transform: translateX(30px);
+  & a {
+    padding: 1em;
+    font-size: 0.9em;
+    color: #f1f1f1;
+    border-bottom: #f1f1f1 solid 3px;
+    &:hover {
+      color: #006837;
+      background-color: #1f1f1f;
+    }
+  }
+}
+#sub .ddcont .dd-list li:focus-within + .ddcont-s {
+  visibility: visible;
+  opacity: 1;
+  transform: translateX(0);
+}
+.ddcont .dd-img {
+  flex-shrink: 0;
+  position: sticky;
+  top: 0;
+  & span {
+    position: absolute;
+    color: #fff;
+    bottom: 30px;
+    left: 30px;
+    font-size: 2.5em;
+    font-weight: bold;
+    text-transform: uppercase;
+  }
+}
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  background-color: #4bb44e;
+  position: fixed;
+  padding: 0.5em 0;
+  width: 100%;
+  bottom: 0;
+  left: 0;
+  z-index: 1000;
+  & > div {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    width: 52.5%;
+    margin-left: auto;
+    & img {
+      background-color: #7fc281;
+      border-radius: 20px;
+      &:hover {
+        background-color: #4bb44e;
+        cursor: pointer;
+        border: solid 2.5px #fff;
+        outline: #000 1.5px solid;
+      }
+      &:active {
+        background-color: #006837;
+      }
+    }
+    & > p {
+      font-size: 0.7em;
+      position: relative;
+      bottom: -0.8em;
+    }
+  }
+  & > img {
+    position: absolute;
+    display: block;
+    bottom: 0;
+    left: 5%;
+  }
+}
+@media all and (max-width: 1278px) {
+  header {
+    display: block;
+  }
+  nav {
+    display: none;
+  }
+  footer {
+    background-color: #00000069;
+  }
+}
+footer .fill {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  position: fixed;
+  background-color: #0000003d;
+  inset: 0;
+  width: 100%;
+  & form {
+    font-size: 0.85em;
+    display: flex;
+    background-color: #fff;
+    flex-direction: column;
+    border: solid 1px;
+    border-radius: 10px;
+    padding: 3em 0 0;
+    margin: 0 1em;
+    & > div {
+      padding: 1em 1.5em;
+      display: flex;
+    }
+    & > div:first-child {
+      flex-direction: column;
+      & > input {
+        margin: 0.2em 0 1em;
+        padding: 1em;
+        outline: none;
+        border: solid 1px;
+        font-size: 1em;
+        &:focus {
+          border-color: green;
+          outline: solid 3px rgba(0, 128, 0, 0.63);
+          outline-offset: 0px;
+        }
+      }
+      & > div {
+        font-weight: bold;
+        color: green;
+        display: flex;
+        align-items: center;
+        gap: 0.25em;
+      }
+    }
+    & > div:last-child {
+      flex-direction: row-reverse;
+      gap: 0.5em;
+      & button {
+        padding: 1em 1.2em;
+        width: 120px;
+        border-radius: 10px;
+        border: none;
+        cursor: pointer;
+        color: #fff;
+        font-size: 1em;
+        transition: all 0.5s ease;
+        &:hover {
+          box-shadow: 0 5px 5px #cdcdcd;
+        }
+      }
+      & button:first-child {
+        background-color: #4bb44e;
+      }
+      & button:last-child {
+        background-color: #006837;
+      }
+    }
+  }
+}
+aside {
+  position: fixed;
+  top: 0;
+  /* right: -0%; */
+  right: -100%;
+  background-color: #fff;
+  height: 100%;
+  width: 400px;
+  z-index: 100;
+  transition: 0.5s ease;
+  overflow: hidden scroll;
+  @media all and (max-width: 420px) {
+    width: 80%;
+  }
+  & div.svg {
+    /* padding: 1em; */
+    display: flex;
+    flex-direction: row-reverse;
+    /* border: solid 1px; */
+    /* position: sticky; */
+    /* top: 0; */
+    & svg {
+      border-radius: 50%;
+      border: solid;
+      width: 25px;
+      height: 25px;
+      position: absolute;
+      top: 15px;
+      right: 50px;
+    }
+    & svg:hover {
+      background-color: #f1f1f1;
+    }
+  }
+  & h2 {
+    margin-top: 2.3em;
+    color: #4bb44e;
+    padding: 1em 1em;
+  }
+  & p {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: solid 1.5px #cdcdcd;
+    padding: 1em;
+    font-size: 0.8em;
+    margin: 0 1em;
+    cursor: pointer;
+    &:hover {
+      background-color: #f1f1f1;
+    }
+  }
+  & .subMenu {
+    width: 100%;
+    height: 120%;
+    background-color: #fff;
+    position: absolute;
+    top: 0;
+    right: -100%;
+    transition: 0.25s ease;
+    & button {
+      display: flex;
+      align-items: center;
+      padding: 7em 1em 2em;
+      width: 100%;
+      border: none;
+      border-bottom: solid 1.5px #bbbbbb;
+      background-color: #fff;
+      color: #4bb44e;
+      font-weight: bold;
+      gap: 1em;
+      font-size: 0.9em;
+      position: sticky;
+      top: 0;
+      right: 0;
+      cursor: pointer;
+      margin-bottom: 1.5em;
+      & svg {
+        rotate: 180deg;
+        margin-left: 1em;
+      }
+    }
+    & p {
+      margin: 0;
+      border: none;
+      padding: 0;
+      & span {
+        border-bottom: #cdcdcd solid 1.5px;
+        padding: 1.2em;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 90%;
+        margin: 0 auto;
+      }
+    }
+    & section {
+      position: absolute;
+      top: 0;
+      background-color: #fff;
+      width: 100%;
+      height: 100%;
+      right: -100%;
+      transition: 0.25s ease;
+      & p {
+        border-bottom: solid 1.2px #cdcdcd;
+        padding: 1em;
+        padding-left: 2em;
+        font-size: 0.8em;
+        margin: 0 1em;
+        cursor: pointer;
+        &:hover {
+          background-color: #f1f1f1;
+        }
+      }
+    }
+    & .showSubmenu {
+      right: 0%;
+    }
+  }
+  & .showSubmenu {
+    right: 0%;
+  }
+}
+.show {
+  right: 0;
+}
+#overlay {
+  inset: 0;
+  position: fixed;
+  background-color: #000;
+  opacity: 0.2;
+  z-index: 99;
+  display: none;
+}
+.show ~ #overlay {
+  display: block;
+}

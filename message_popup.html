@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Send Message</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            display: flex;
+            background-color: #f1f1f1;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+        }
+        form{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: .85em;
+            display: flex;
+            background-color: #fff;
+            flex-direction: column;
+            border: solid 1px;
+            border-radius: 10px;
+            padding: 3em 0 0;
+            &>div{
+                padding: 1em 1.5em;
+                display: flex;
+            }
+            &>div:first-child{
+                flex-direction: column;
+                /* &>*{
+                } */
+                &>input{
+                    font-family: inherit;
+                    margin:.2em 0 1em;
+                    padding: 1.2em;
+                    outline: none;
+                    border: solid 1px;
+                    font-size: 1em;
+                    &:focus{
+                        border-color: green;
+                        outline: solid 3px rgba(0, 128, 0, 0.63);
+                        outline-offset: 0px;
+                    }
+                }
+                &>div{
+                    font-weight: bold;
+                    color: green;
+                    display: flex;
+                    align-items: center;
+                    gap: .25em;
+                }
+            }
+            &>div:last-child{
+                flex-direction: row-reverse;
+                gap:.5em;
+                & button{
+                    padding: 1em 1.2em;
+                    width: 120px;
+                    border-radius: 10px;
+                    border: none;
+                    cursor: pointer;
+                    color: #fff;
+                    font-size: 1em;
+                    font-family: inherit;
+                    transition: all 0.5s ease;
+                    &:hover{
+                        box-shadow: 0 5px 5px #cdcdcd;
+                    }
+                }
+                & button:first-child{
+                    background-color: #4bb44e;
+                }
+                & button:last-child{
+                    background-color: #006837;
+                }
+            }
+        }
+    </style>
+</head>
+<body>
+    <form action="">
+        <div>
+            <p>Please fill in the details to continue</p>
+            <input type="text" name="Name" id="name" placeholder="Name">
+            <input type="tel" name="Phone" id="phone" placeholder="Glo Phone Number">
+            <input type="email" name="Email" id="email" placeholder="Email">
+            <div><input type="checkbox" name="Subscribe" id="subscribe"><label for="subscribe">Subscribe to Receive Emails on Discounts, Offers and Promotions</label></div>
+        </div>
+        <hr>
+        <div>
+            <button type="submit">Continue</button>
+            <button type="button">Close</button>
+        </div>
+    </form>
+</body>
+</html>
